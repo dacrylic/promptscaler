@@ -25,7 +25,7 @@ PromptScaler is a lightweight Streamlit application for testing prompts at scale
 
 ### 1. Clone the repository
 
-    git clone https://github.com/<dacrylic/promptscaler.git
+    git clone https://github.com/dacrylic/promptscaler.git
     cd promptscaler
 
 ### 2. Create a virtual environment (optional)
