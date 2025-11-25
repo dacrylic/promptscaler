@@ -1,0 +1,69 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.db
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.spec
+
+# Logs
+*.log
+
+# Cache
+.cache/
+*.cache
+*cache*
+
+# --- Streamlit ---
+# Streamlit specific temp files
+.streamlit/secrets.toml
+.streamlit/*.json
+
+# Prevent uploading your OpenAI keys by mistake
+secrets.toml
+apikey.txt
+openai_key.txt
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- VSCode ---
+.vscode/
+
+# --- PyCharm ---
+.idea/
+
+# --- Data files (optional, but recommended)
+# Comment these out if you want to commit sample CSVs
+*.csv
+*.tsv
+*.xlsx
+
+# --- Large files / models ---
+*.bin
+*.h5
+*.pt
+*.pth
+*.model
+
+# --- Misc ---
+*.swp
